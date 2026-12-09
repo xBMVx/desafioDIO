@@ -1,0 +1,11 @@
+msfadmin
+user
+service
+postgres
+root
+sys
+klog
+nobody
+dhcp
+syslog
+
